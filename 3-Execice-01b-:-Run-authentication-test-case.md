@@ -1,3 +1,5 @@
+Dans SoapUI, sélectionner le request d'authentification
+Click droit
 Add to test case  
 Test suite : TS1  
 test case : TC1  
