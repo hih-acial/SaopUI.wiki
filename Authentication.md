@@ -1,3 +1,5 @@
+https://taigaio.github.io/taiga-doc/dist/api.html#auth-normal-login  
+
 POST  
 https://api.taiga.io/api/v1/auth  
 {  
